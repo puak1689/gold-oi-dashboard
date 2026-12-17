@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T19:50+07:00",
- "n_plans": 275,
+ "updated_at": "2026-12-18T00:53+07:00",
+ "n_plans": 276,
  "stats": {
   "tp": 25,
   "sl": 47,
@@ -9,12 +9,6 @@
  },
  "win_rate": 34.7,
  "recent": [
-  {
-   "ts": "2026-12-11T05:25",
-   "session": "13:00",
-   "bias": "short",
-   "outcomes": null
-  },
   {
    "ts": "2026-12-11T14:15",
    "session": "13:00",
@@ -66,6 +60,12 @@
   {
    "ts": "2026-12-17T19:50",
    "session": "19:00",
+   "bias": "short",
+   "outcomes": null
+  },
+  {
+   "ts": "2026-12-18T00:53",
+   "session": "13:00",
    "bias": "short",
    "outcomes": null
   }
